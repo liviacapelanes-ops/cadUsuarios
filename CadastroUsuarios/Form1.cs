@@ -1,10 +1,15 @@
 namespace CadastroUsuarios
 {
-    public partial class Form1 : Form
+    public partial class frm : Form
     {
-        public Form1()
+        public frm()
         {
             InitializeComponent();
+        }
+
+        private void btnPC_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
